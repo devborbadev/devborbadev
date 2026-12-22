@@ -1,60 +1,55 @@
-# Hey, I'm Arthur Alves Borba!
+# Olá, eu sou Arthur Alves Borba 👋
 
-### Aspiring Software Developer
+### Desenvolvedor em formação | Desenvolvimento Web
 
-I'm a student of **Internet Computing**, passionate about technology, programming and problem-solving.
+Sou estudante de **Informática para Internet no SENAI** e do Ensino Médio. Estou desenvolvendo minhas habilidades em programação por meio de projetos práticos, explorando principalmente desenvolvimento web e construção de aplicações.
 
-I'm currently building my programming skills, exploring new technologies and developing projects to turn ideas into reality.
-
----
-
-### 🚀 About Me
-
-- 🎓 Studying Internet Computing at SENAI
-- 💻 Learning programming and web development
-- 🐍 Exploring Python and Java
-- 🔐 Interested in Cybersecurity and Pentesting
-- 🧠 Improving my programming logic every day
-- 🚀 Always looking for new challenges and opportunities to learn
+Gosto de aprender novas tecnologias, resolver problemas e transformar ideias em projetos funcionais.
 
 ---
 
-### 🛠️ Technologies & Tools
+## Sobre mim
+
+- 🎓 Estudante de Informática para Internet — SENAI
+- 💻 Foco atual em desenvolvimento web e aplicações
+- 🧩 Aprendendo e praticando com projetos próprios
+- 🤝 Interesse em oportunidades de aprendizagem e desenvolvimento profissional
+
+## Tecnologias e ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,nodejs,express,postgres,git,github,vscode" alt="Tecnologias e ferramentas" />
 </p>
 
+**Nível atual:** conhecimentos iniciais em desenvolvimento web e programação. Estou evoluindo essas habilidades com prática e projetos.
+
+## Projetos
+
+### [Moovin](https://github.com/devborbadev/moovin)
+Aplicação de organização financeira pessoal, desenvolvida com frontend web, API em Node.js/Express e banco de dados PostgreSQL.
+
+### [BarberPro](https://github.com/devborbadev/BarberPro)
+Sistema web de agendamento para barbearias, com seleção de serviços, profissionais, horários e painel administrativo. Utiliza armazenamento local no navegador.
+
+### [Bot-Tickets-Discord](https://github.com/devborbadev/Bot-Tickets-Discord)
+Bot para gerenciamento de tickets no Discord, desenvolvido em Python com recursos de criação de canais privados, controle de permissões e registro de conversas.
+
 ---
 
-### 🎯 Currently Focused On
+## Ferramentas que utilizo
 
-- Improving programming logic
-- Building web development projects
-- Learning Python and Java
-- Exploring Cybersecurity fundamentals
-- Growing as a developer
+- Visual Studio Code
+- Git e GitHub
+- PostgreSQL
+- Node.js
+
+## Contato
+
+- 📧 [E-mail](mailto:Arthuralves.inv@gmail.com)
+- 💻 [GitHub](https://github.com/devborbadev)
 
 ---
-
-### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=devborbadev&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devborbadev&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
----
-
-### 📫 Contact
-
-- 💻 GitHub: [@devborbadev](https://github.com/devborbadev)
-<a href="mailto:Arthuralves.inv@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
----
-
-<p align="center">
-  <i>"Learning, building & improving every day."</i>
+  <i>Aprendendo na prática, construindo projetos e evoluindo um passo de cada vez.</i>
 </p>
